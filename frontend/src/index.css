@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 25% 98%;
+    --foreground: 223 19% 14%;
+    --card: 0 0% 100%;
+    --card-foreground: 223 19% 14%;
+    --primary: 228 87% 57%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 216 33% 96%;
+    --secondary-foreground: 222 47% 19%;
+    --muted: 216 25% 95%;
+    --muted-foreground: 217 13% 43%;
+    --accent: 41 100% 88%;
+    --accent-foreground: 24 68% 28%;
+    --border: 220 18% 89%;
+    --input: 220 18% 89%;
+    --ring: 228 87% 57%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html,
+  body,
+  #root {
+    @apply min-h-screen;
+  }
+
+  body {
+    @apply bg-background font-sans text-foreground antialiased;
+    background-image: radial-gradient(circle at 10% 0%, rgba(68, 107, 255, 0.12), transparent 34%);
+  }
+}
+
+@layer utilities {
+  .surface-grid {
+    background-image:
+      linear-gradient(hsl(var(--border) / 0.45) 1px, transparent 1px),
+      linear-gradient(90deg, hsl(var(--border) / 0.45) 1px, transparent 1px);
+    background-size: 30px 30px;
+  }
+
+  .hero-text {
+    @apply font-display text-5xl leading-[0.95] tracking-tight md:text-7xl;
+  }
+
+  .eyebrow {
+    @apply text-[0.68rem] uppercase tracking-[0.22em] text-muted-foreground;
+  }
+}
