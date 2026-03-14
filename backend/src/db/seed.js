@@ -1,39 +1,39 @@
-require("dotenv/config");
+﻿require("dotenv/config");
 
 const pool = require("./index");
-const { hashPassword } = require("../services/auth.service");
+const { hashPassword } = require("../modules/auth/auth.service");
 
-const { createWarehouse } = require("../services/warehouse.service");
-const { createLocation } = require("../services/location.service");
-const { createCategory } = require("../services/category.service");
-const { createUOM } = require("../services/uom.service");
-const { createProduct } = require("../services/product.service");
-const { createSupplier } = require("../services/supplier.service");
-const { createCustomer } = require("../services/customer.service");
+const { createWarehouse } = require("../modules/warehouses/warehouse.service");
+const { createLocation } = require("../modules/locations/location.service");
+const { createCategory } = require("../modules/categories/category.service");
+const { createUOM } = require("../modules/uom/uom.service");
+const { createProduct } = require("../modules/products/product.service");
+const { createSupplier } = require("../modules/suppliers/supplier.service");
+const { createCustomer } = require("../modules/customers/customer.service");
 const {
   createReceipt,
   addReceiptItem,
   updateReceiptStatus,
   validateReceipt,
-} = require("../services/receipt.service");
+} = require("../modules/receipts/receipt.service");
 const {
   createTransfer,
   addTransferItem,
   updateTransferStatus,
   validateTransfer,
-} = require("../services/transfer.service");
+} = require("../modules/transfers/transfer.service");
 const {
   createDelivery,
   addDeliveryItem,
   updateDeliveryStatus,
   validateDelivery,
-} = require("../services/delivery.service");
+} = require("../modules/deliveries/delivery.service");
 const {
   createAdjustment,
   addAdjustmentItem,
   updateAdjustmentStatus,
   validateAdjustment,
-} = require("../services/adjustment.service");
+} = require("../modules/adjustments/adjustment.service");
 
 async function seed() {
   console.log("Starting seed...");

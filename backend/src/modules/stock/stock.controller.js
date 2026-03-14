@@ -2,7 +2,7 @@
   getAllStock,
   getStockByProduct,
   getStockByLocation,
-} = require('./');
+} = require('./stock.service');
 
 async function getAll(_req, res) {
   try {

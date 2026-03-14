@@ -1,6 +1,6 @@
 const { WebSocketServer } = require("ws");
 const url = require("url");
-const { verifyJWT } = require("../services/auth.service");
+const { verifyJWT } = require("../modules/auth/auth.service");
 const { stockEvents } = require("./pg-listener");
 
 function initWsGateway(httpServer) {

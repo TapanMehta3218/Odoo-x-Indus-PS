@@ -4,7 +4,7 @@ const {
   getAll,
   getByProduct,
   getByLocation,
-} = require('./');
+} = require('./stock.controller');
 
 const router = express.Router();
 

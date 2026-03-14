@@ -1,6 +1,6 @@
 ﻿const pool = require('../../db');
-const redis = require('../../config/');
-const { getAuditQueueHealth } = require('../../queues/');
+const redis = require('../../config/redis');
+const { getAuditQueueHealth } = require('../../queues/audit.queue');
 
 async function getHealth(_req, res) {
   const checks = {
