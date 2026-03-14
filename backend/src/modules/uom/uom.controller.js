@@ -3,7 +3,7 @@
   createUOM,
   updateUOM,
   deleteUOM,
-} = require("../services/uom.service");
+} = require("./uom.service");
 
 function mapErrorToStatus(errorMessage) {
   if (errorMessage.includes("already exists")) {

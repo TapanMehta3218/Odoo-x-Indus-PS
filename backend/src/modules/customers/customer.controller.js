@@ -2,7 +2,7 @@
   getAllCustomers,
   createCustomer,
   updateCustomer,
-} = require("../services/customer.service");
+} = require("./customer.service");
 
 async function getAll(_req, res) {
   try {

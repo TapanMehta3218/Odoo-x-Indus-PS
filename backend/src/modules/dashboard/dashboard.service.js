@@ -1,5 +1,5 @@
-﻿const pool = require("../db");
-const { getDashboardCache, setDashboardCache } = require("../cache/stock-cache");
+﻿const pool = require("../../db");
+const { getDashboardCache, setDashboardCache } = require("../../cache/stock-cache");
 
 function buildCategoryWarehouseFilters({ warehouse_id, category_id }, params, aliases = {}) {
   const conditions = [];

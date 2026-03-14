@@ -1,5 +1,5 @@
-const express = require("express");
-const { requireAuth } = require("../middleware/auth.middleware");
+﻿const express = require("express");
+const { requireAuth } = require("../../middleware/auth.middleware");
 const {
 getAll,
 searchBySku,
@@ -7,7 +7,7 @@ getOne,
 create,
 update,
 remove,
-} = require("../controllers/product.controller");
+} = require("./product.controller");
 
 const router = express.Router();
 

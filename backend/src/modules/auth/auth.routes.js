@@ -1,12 +1,12 @@
-const router = require("express").Router();
-const { requireAuth } = require("../middleware/auth.middleware");
+﻿const router = require("express").Router();
+const { requireAuth } = require("../../middleware/auth.middleware");
 const {
   register,
   login,
   me,
   forgotPassword,
   resetPassword,
-} = require("../controllers/auth.controller");
+} = require("./auth.controller");
 
 router.post("/register", register);
 router.post("/login", login);

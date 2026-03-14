@@ -2,7 +2,7 @@
   getAllSuppliers,
   createSupplier,
   updateSupplier,
-} = require("../services/supplier.service");
+} = require("./supplier.service");
 
 async function getAll(_req, res) {
   try {

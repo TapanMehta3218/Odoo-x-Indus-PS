@@ -3,7 +3,7 @@
   createCategory,
   updateCategory,
   deleteCategory,
-} = require("../services/category.service");
+} = require("./category.service");
 
 function mapErrorToStatus(errorMessage) {
   if (errorMessage.includes("already exists")) {

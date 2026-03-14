@@ -1,4 +1,4 @@
-const pool = require("../db");
+﻿const pool = require("../../db");
 
 async function getAllLocations({ warehouse_id } = {}) {
   const hasWarehouseFilter = warehouse_id !== undefined && warehouse_id !== null && warehouse_id !== "";

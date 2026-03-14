@@ -6,7 +6,7 @@
   removeReceiptItem,
   updateReceiptStatus,
   validateReceipt,
-} = require("../services/receipt.service");
+} = require("./receipt.service");
 
 function mapReceiptError(error) {
   const message = error.message || "";

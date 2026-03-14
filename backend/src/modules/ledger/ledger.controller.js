@@ -1,8 +1,8 @@
-const {
+﻿const {
   getLedger,
   getCurrentStock,
   getStockByLocation,
-} = require("../services/ledger.service");
+} = require("./ledger.service");
 
 async function getAll(req, res) {
   try {

@@ -1,11 +1,11 @@
 ﻿const express = require("express");
-const { requireAuth } = require("../middleware/auth.middleware");
+const { requireAuth } = require("../../middleware/auth.middleware");
 const {
 	getAll,
 	create,
 	update,
 	remove,
-} = require("../controllers/uom.controller");
+} = require("./uom.controller");
 
 const router = express.Router();
 

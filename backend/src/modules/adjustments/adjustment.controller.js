@@ -6,7 +6,7 @@
   removeAdjustmentItem,
   updateAdjustmentStatus,
   validateAdjustment,
-} = require("../services/adjustment.service");
+} = require("./adjustment.service");
 
 function mapAdjustmentError(error) {
   const message = error.message || "";

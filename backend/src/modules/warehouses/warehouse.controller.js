@@ -1,8 +1,8 @@
-const {
+﻿const {
   getAllWarehouses,
   createWarehouse,
   updateWarehouse,
-} = require("../services/warehouse.service");
+} = require("./warehouse.service");
 
 function mapErrorToStatus(message) {
   if (message.includes("already exists")) {

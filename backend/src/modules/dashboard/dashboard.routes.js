@@ -1,10 +1,10 @@
 ﻿const express = require("express");
-const { requireAuth } = require("../middleware/auth.middleware");
+const { requireAuth } = require("../../middleware/auth.middleware");
 const {
 	getKPIs,
 	getLowStock,
 	getMovements,
-} = require("../controllers/dashboard.controller");
+} = require("./dashboard.controller");
 
 const router = express.Router();
 

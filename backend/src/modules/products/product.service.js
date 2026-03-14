@@ -1,9 +1,9 @@
-﻿const pool = require("../db");
+﻿const pool = require("../../db");
 const {
   getProductCache,
   setProductCache,
   invalidateProductCache,
-} = require("../cache/stock-cache");
+} = require("../../cache/stock-cache");
 
 function buildProductFilters({ category_id, search, is_active }, params) {
   const conditions = [];

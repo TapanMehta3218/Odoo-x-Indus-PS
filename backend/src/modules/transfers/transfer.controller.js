@@ -6,7 +6,7 @@
   removeTransferItem,
   updateTransferStatus,
   validateTransfer,
-} = require("../services/transfer.service");
+} = require("./transfer.service");
 
 function mapTransferError(error) {
   const message = error.message || "";

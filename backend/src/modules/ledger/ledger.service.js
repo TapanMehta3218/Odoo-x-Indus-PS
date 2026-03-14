@@ -1,5 +1,5 @@
-﻿const pool = require("../db");
-const { getStockCache, setStockCache } = require("../cache/stock-cache");
+﻿const pool = require("../../db");
+const { getStockCache, setStockCache } = require("../../cache/stock-cache");
 
 function buildLedgerFilters(
   { product_id, location_id, warehouse_id, movement_type, reference_type, from, to },

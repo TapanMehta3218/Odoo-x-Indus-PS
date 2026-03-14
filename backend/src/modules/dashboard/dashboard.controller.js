@@ -1,8 +1,8 @@
-const {
+﻿const {
   getKPIs: getKPIsData,
   getLowStockProducts,
   getMovementTrends,
-} = require("../services/dashboard.service");
+} = require("./dashboard.service");
 
 async function getKPIs(req, res) {
   try {

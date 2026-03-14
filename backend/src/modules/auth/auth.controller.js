@@ -1,4 +1,4 @@
-const {
+﻿const {
   createUser,
   findUserByEmail,
   findUserById,
@@ -9,7 +9,7 @@ const {
   validateOTP,
   hashPassword,
   updatePassword,
-} = require("../services/auth.service");
+} = require("./auth.service");
 
 async function register(req, res) {
   try {

@@ -14,22 +14,22 @@ app.use(auditRequest);
 
 const apiRouter = express.Router();
 
-apiRouter.use('/health', require('./routes/health.routes'));
-apiRouter.use('/auth', require('./routes/auth.routes'));
-apiRouter.use('/categories', require('./routes/category.routes'));
-apiRouter.use('/uom', require('./routes/uom.routes'));
-apiRouter.use('/products', require('./routes/product.routes'));
-apiRouter.use('/warehouses', require('./routes/warehouse.routes'));
-apiRouter.use('/locations', require('./routes/location.routes'));
-apiRouter.use('/suppliers', require('./routes/supplier.routes'));
-apiRouter.use('/customers', require('./routes/customer.routes'));
-apiRouter.use('/receipts', require('./routes/receipt.routes'));
-apiRouter.use('/deliveries', require('./routes/delivery.routes'));
-apiRouter.use('/transfers', require('./routes/transfer.routes'));
-apiRouter.use('/adjustments', require('./routes/adjustment.routes'));
-apiRouter.use('/ledger', require('./routes/ledger.routes'));
-apiRouter.use('/stock', require('./routes/stock.routes'));
-apiRouter.use('/dashboard', require('./routes/dashboard.routes'));
+apiRouter.use('/health', require('./modules/health/health.routes'));
+apiRouter.use('/auth', require('./modules/auth/auth.routes'));
+apiRouter.use('/categories', require('./modules/categories/category.routes'));
+apiRouter.use('/uom', require('./modules/uom/uom.routes'));
+apiRouter.use('/products', require('./modules/products/product.routes'));
+apiRouter.use('/warehouses', require('./modules/warehouses/warehouse.routes'));
+apiRouter.use('/locations', require('./modules/locations/location.routes'));
+apiRouter.use('/suppliers', require('./modules/suppliers/supplier.routes'));
+apiRouter.use('/customers', require('./modules/customers/customer.routes'));
+apiRouter.use('/receipts', require('./modules/receipts/receipt.routes'));
+apiRouter.use('/deliveries', require('./modules/deliveries/delivery.routes'));
+apiRouter.use('/transfers', require('./modules/transfers/transfer.routes'));
+apiRouter.use('/adjustments', require('./modules/adjustments/adjustment.routes'));
+apiRouter.use('/ledger', require('./modules/ledger/ledger.routes'));
+apiRouter.use('/stock', require('./modules/stock/stock.routes'));
+apiRouter.use('/dashboard', require('./modules/dashboard/dashboard.routes'));
 
 app.use('/api', apiRouter);
 app.use('/', apiRouter);

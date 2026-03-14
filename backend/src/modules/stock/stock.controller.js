@@ -1,8 +1,8 @@
-const {
+﻿const {
   getAllStock,
   getStockByProduct,
   getStockByLocation,
-} = require('../services/stock.service');
+} = require('./');
 
 async function getAll(_req, res) {
   try {

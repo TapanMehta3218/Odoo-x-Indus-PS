@@ -1,4 +1,4 @@
-﻿const pool = require("../db");
+﻿const pool = require("../../db");
 
 async function getAllSuppliers() {
   const { rows } = await pool.query("SELECT * FROM suppliers ORDER BY supplier_name");

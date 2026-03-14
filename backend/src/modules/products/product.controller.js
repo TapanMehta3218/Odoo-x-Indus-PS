@@ -4,7 +4,7 @@
   createProduct,
   updateProduct,
   deleteProduct,
-} = require("../services/product.service");
+} = require("./product.service");
 
 function mapErrorToStatus(message) {
   if (message === "SKU already exists") {

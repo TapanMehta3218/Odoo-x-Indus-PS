@@ -1,8 +1,8 @@
-const bcrypt = require("bcrypt");
+﻿const bcrypt = require("bcrypt");
 const jwt = require("jsonwebtoken");
-const pool = require("../db");
-const redis = require("../config/redis");
-const { otpKey } = require("../cache/redis-keys");
+const pool = require("../../db");
+const redis = require("../../config/redis");
+const { otpKey } = require("../../cache/redis-keys");
 
 async function findUserByEmail(email) {
   const query = `

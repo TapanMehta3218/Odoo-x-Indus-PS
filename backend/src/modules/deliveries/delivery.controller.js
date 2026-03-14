@@ -8,7 +8,7 @@
   validateDelivery,
   reserveStock,
   releaseReservation,
-} = require("../services/delivery.service");
+} = require("./delivery.service");
 
 function mapDeliveryError(error) {
   const message = error.message || "";

@@ -3,7 +3,7 @@
   getLocationsByWarehouse,
   createLocation,
   updateLocation,
-} = require("../services/location.service");
+} = require("./location.service");
 
 function mapErrorToStatus(message) {
   if (message.includes("already exists")) {
